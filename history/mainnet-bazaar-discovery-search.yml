@@ -1,7 +1,7 @@
 url: https://mainnet.rail402.dev/discovery/search?query=weather&limit=1
 status: up
 code: 200
-responseTime: 126
-lastUpdated: 2026-12-11T11:57:45.255Z
+responseTime: 80
+lastUpdated: 2026-12-12T12:14:03.510Z
 startTime: 2026-12-06T16:36:13.430Z
 generator: Upptime <https://github.com/upptime/upptime>
